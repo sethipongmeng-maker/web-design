@@ -64,6 +64,97 @@ main {
     gap: 14px;
 }
 
+.about-section {
+    grid-column: 1 / -1;
+}
+
+.about-section h1,
+.about-section h2 {
+    margin: 0;
+}
+
+.about-section h1 {
+    font-size: 30px;
+}
+
+.about-section h2 {
+    margin-top: 8px;
+    font-size: 22px;
+}
+
+.about-section p,
+.about-section ul {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.about-section ul {
+    padding-left: 24px;
+}
+
+.contact-section {
+    grid-column: 1 / -1;
+}
+
+.contact-section h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.contact-section p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.contact-form {
+    display: grid;
+    gap: 14px;
+}
+
+.form-row {
+    display: grid;
+    gap: 6px;
+}
+
+.form-row label {
+    font-size: 16px;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #29b497;
+    border-radius: 6px;
+    color: #334155;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.form-row textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    justify-self: start;
+    border: 0;
+    border-radius: 6px;
+    background: #179388;
+    color: #ffffff;
+    padding: 12px 20px;
+    font: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #116f67;
+}
+
 article {
     background: #e9e2da;
     border-color: #e25329;
@@ -131,4 +222,19 @@ footer {
     aside {
         min-height: 180px;
     }
+}
+
+nav {
+    grid-column: 1 / -1;
+    background: #e0f0fd;
+    padding: 12px;
+    text-align: center;
+    font-size: 20px;
+}
+
+nav a {
+    margin: 0 12px;
+    color: #0085d6;
+    text-decoration: none;
+    font-weight: 700;
 }
