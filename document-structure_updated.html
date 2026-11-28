@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document-structure.html</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            background: #f9fafc;
+        }
+
+        body {
+            width: min(820px, 100%);
+            margin: 0 auto;
+            min-height: 100vh;
+            background: #f9fafc;
+            color: #334155;
+            font-family: "Avenir Next", "Segoe UI", sans-serif;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: stretch;
+            row-gap: 8px;
+            column-gap: 16px;
+            padding: 28px 20px 40px;
+        }
+
+        header,
+        footer {
+            grid-column: 1 / -1;
+        }
+
+        header,
+        aside,
+        footer {
+            border: 2.5px solid;
+            border-radius: 16px;
+            font-weight: 700;
+            font-size: 26px;
+            letter-spacing: 0.2px;
+        }
+
+        header {
+            background: #ede5fd;
+            border-color: #7b3ceb;
+            color: #7830e9;
+            height: 92px;
+            display: grid;
+            place-items: center;
+        }
+
+        aside {
+            background: #deecf5;
+            border-color: #0d81ba;
+            color: #0069b1;
+            padding: 16px 12px;
+            text-align: center;
+        }
+
+        footer {
+            background: #dfedee;
+            border-color: #198e85;
+            color: #007467;
+            height: 96px;
+            display: grid;
+            place-items: center;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            header,
+            aside,
+            footer {
+                font-size: 20px;
+            }
+
+            aside {
+                min-height: 180px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>&lt;header&gt;</header>
+    <aside>&lt;aside&gt;</aside>
+    <aside>&lt;aside&gt;</aside>
+    <footer>&lt;footer&gt;</footer>
+</body>
+
+</html>
