@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+         min-height: 100vh;
+        display: flex;
+        justify-content: center;
+         align-items: center;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: #003a70;
+    }
+    @keyframes moveBg {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    form {
+      width: 420px;
+      padding: 30px 35px;
+      border-radius: 16px;
+      background: white;
+      border-top: 5px solid #f5b400;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 0.6s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 { margin: 0 0 5px; text-align: center; color: #003a70; }
+    .subtitle { text-align: center; color: #6b7a8c; margin: 0 0 20px; font-size: 14px; }
+
+    .row { display: flex; gap: 12px; }
+    .row div { flex: 1; }
+
+    label {
+      display: block;
+      margin-top: 14px;
+      margin-bottom: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #003a70;
+    }
+
+    input[type="text"], input[type="email"], select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c9d3df;
+      border-radius: 8px;
+      font-size: 15px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #f5b400;
+      box-shadow: 0 0 0 3px rgba(245, 180, 0, 0.2);
+    }
+
+    .gender { display: flex; gap: 10px; }
+
+    .gender label {
+      flex: 1;
+      margin: 0;
+      padding: 10px;
+      text-align: center;
+      border: 1px solid #c9d3df;
+      border-radius: 8px;
+      font-weight: normal;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .gender label:hover { border-color: #003a70; }
+
+    .gender input { display: none; }
+
+    .gender input:checked + label {
+      background: #003a70;
+      border-color: #003a70;
+      color: white;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 24px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #f5b400;
+      color: #003a70;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    button:hover {
+      background: #e0a300;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 12px rgba(245, 180, 0, 0.35);
+    }
+  </style>
+</head>
+<body>
+
+  <form action="#" method="post">
+    <h1>Student Registration</h1>
+    <p class="subtitle">Fill in your details below</p>
+
+    <div class="row">
+      <div>
+        <label for="firstname">First Name</label>
+        <input type="text" id="firstname" name="firstname" placeholder="e.g. Sophea"
+               minlength="4" maxlength="10" pattern="[A-Za-z]{4,10}"
+               title="4 to 10 letters only" required>
+      </div>
+      <div>
+        <label for="lastname">Last Name</label>
+        <input type="text" id="lastname" name="lastname" placeholder="e.g. Sokha"
+               minlength="4" maxlength="10" pattern="[A-Za-z]{4,10}"
+               title="4 to 10 letters only" required>
+      </div>
+    </div>
+
+    <label for="nickname">Nickname</label>
+    <input type="text" id="nickname" name="nickname" placeholder="Optional">
+
+    <label>Gender</label>
+    <div class="gender">
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+
+      <input type="radio" id="others" name="gender" value="others">
+      <label for="others">Others</label>
+    </div>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+    <label for="subject">Subject</label>
+    <select id="subject" name="subject" required>
+      <option value="">-- Choose a subject --</option>
+      <option value="web-design">Web Design</option>
+      <option value="ux-ui">UX-UI Design</option>
+      <option value="math">Mathematics for Computing</option>
+      <option value="english">English for Computing</option>
+      <option value="a-plus">A+</option>
+    </select>
+
+    <button type="submit">Register</button>
+  </form>
+
+</body>
+</html>
